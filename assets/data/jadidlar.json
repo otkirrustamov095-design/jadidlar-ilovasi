@@ -1,0 +1,138 @@
+{
+  "jadids": [
+    {
+      "id": "behbudiy",
+      "name": "Mahmudxo‘ja Behbudiy",
+      "born": 1875,
+      "died": 1919,
+      "short": "Jadidchilikning asoschilaridan biri, ma’rifatparvar, dramaturg.",
+      "bio": "Mahmudxo‘ja Behbudiy jadid maktablari, darsliklar va sahna asarlari orqali o‘zbek ma’rifatini yuksaltirishga katta hissa qo‘shgan. U \"Padarkush\" dramasi, darsliklar va gazeta faoliyati orqali yangi avlod tarbiyasini maqsad qilgan.",
+      "image": "assets/images/behbudiy.jpg",
+      "works": ["Padarkush", "Tarbiyayi Atfol", "Kitobat Ul-Attibbo"],
+      "photos": ["assets/images/beh1.jpg", "assets/images/beh2.jpg"],
+      "timeline": [
+        { "year": 1903, "text": "Yangi usuldagi maktab ochdi." },
+        { "year": 1911, "text": "O‘quv darsliklari yaratdi." },
+        { "year": 1913, "text": "‘Padarkush’ sahna asarini yozdi." },
+        { "year": 1917, "text": "Gazeta faoliyatini kuchaytirdi." }
+      ]
+    },
+    {
+      "id": "fitrat",
+      "name": "Abdulla Fitrat",
+      "born": 1886,
+      "died": 1938,
+      "short": "O‘zbek adabiyoti va ma’rifatining ulkan namoyandasi.",
+      "bio": "Fitrat jadid adabiyoti va markaziy ma’rifatparvarlik harakati vakili bo‘lib, ‘Munozara’, ‘Oqchopon’ va boshqa asarlari bilan mashhur. U o‘zbek adabiy tilining rivojida muhim rol o‘ynagan.",
+      "image": "assets/images/fitrat.jpg",
+      "works": ["Munozara", "Hind Sayyohi", "Abulfayzxon"],
+      "photos": ["assets/images/fit1.jpg", "assets/images/fit2.jpg"],
+      "timeline": [
+        { "year": 1908, "text": "Istanbulda ta’lim oldi." },
+        { "year": 1911, "text": "‘Munozara’ asarini yozdi." },
+        { "year": 1920, "text": "Adabiy islohotlar boshida turdi." }
+      ]
+    },
+    {
+      "id": "avloniy",
+      "name": "Abdulla Avloniy",
+      "born": 1878,
+      "died": 1934,
+      "short": "O‘zbek pedagogi, aktyor, shoir, jadid maktablari asoschilaridan.",
+      "bio": "Avloniy o‘zbek teatrining otalaridan biri. U ‘Turkiy Guliston yoxud Axloq’, ‘Maktab Gulistoni’ kabi asarlar bilan o‘zbek tarbiyasini yuksaltirgan.",
+      "image": "assets/images/avloniy.jpg",
+      "works": ["Turkiy Guliston", "Maktab Gulistoni", "Sherlar devoni"],
+      "photos": ["assets/images/avl1.jpg", "assets/images/avl2.jpg"],
+      "timeline": [
+        { "year": 1904, "text": "O‘qituvchilar madrasasi ochdi." },
+        { "year": 1913, "text": "‘Turkiy Guliston’ni yozdi." }
+      ]
+    },
+    {
+      "id": "qodiriy",
+      "name": "Abdulla Qodiriy",
+      "born": 1894,
+      "died": 1938,
+      "short": "O‘zbek romanchiligining asoschisi, «O‘tkan kunlar» muallifi.",
+      "bio": "Qodiriy jadid adabiyoti va tarixiy roman janrining asoschilaridan biri bo‘lib, ‘O‘tkan kunlar’, ‘Mehrobdan Chayon’ kabi romanlari bilan mashhur.",
+      "image": "assets/images/qodiriy.jpg",
+      "works": ["O‘tkan kunlar", "Mehrobdan chayon"],
+      "photos": ["assets/images/qod1.jpg", "assets/images/qod2.jpg"],
+      "timeline": [
+        { "year": 1922, "text": "‘O‘tkan kunlar’ni chop etdi." },
+        { "year": 1927, "text": "‘Mehrobdan Chayon’ chiqqan." }
+      ]
+    },
+    {
+      "id": "cholpon",
+      "name": "Cho‘lpon",
+      "born": 1897,
+      "died": 1938,
+      "short": "Shoir, dramaturg, tarjimon, jadid ma’rifatparvari.",
+      "bio": "Cho‘lpon jadidchilikning eng yorqin adabiy vakillaridan bo‘lib, uning ‘Kecha va kunduz’ romani o‘zbek adabiyoti durdonalaridan.",
+      "image": "assets/images/cholpon.jpg",
+      "works": ["Kecha va kunduz", "Go‘zal", "Binafsha"],
+      "photos": ["assets/images/chol1.jpg"],
+      "timeline": [
+        { "year": 1926, "text": "‘Kecha va kunduz’ romani." }
+      ]
+    },
+    {
+      "id": "hamza",
+      "name": "Hamza Hakimzoda Niyoziy",
+      "born": 1889,
+      "died": 1929,
+      "short": "Shoir, dramaturg, ma’rifatparvar.",
+      "bio": "Hamza o‘zbek dramaturgiyasi va teatrining ilk vakillaridan. U ‘Boy ila xizmatchi’, ‘Zaharli hayot’ kabi asarlar yaratgan.",
+      "image": "assets/images/hamza.jpg",
+      "works": ["Boy ila Xizmatchi", "Zaharli Hayot"],
+      "photos": ["assets/images/ham1.jpg"],
+      "timeline": [
+        { "year": 1910, "text": "She’riy faoliyat boshlandi." },
+        { "year": 1925, "text": "Dramalar yaratdi." }
+      ]
+    },
+    {
+      "id": "mashrab",
+      "name": "Mashrab Siddiqiy",
+      "born": 1854,
+      "died": 1910,
+      "short": "Shoir va ma’rifatparvar jadidlar avvalboshlari.",
+      "bio": "Mashrab o‘zbek adabiyotida xalqona ruhni targ‘ib qilgan. Jadidchilikning ilk ilhomchilari orasida.",
+      "image": "assets/images/mashrab.jpg",
+      "works": ["Devon", "She’rlar"],
+      "photos": ["assets/images/mash1.jpg"],
+      "timeline": [
+        { "year": 1890, "text": "She’rlar to‘plami yaratdi." }
+      ]
+    },
+    {
+      "id": "munavvarqori",
+      "name": "Munavvar Qori",
+      "born": 1878,
+      "died": 1931,
+      "short": "Ma’rifatchi, jadid maktablari asoschilaridan biri.",
+      "bio": "Munavvar Qori yangi usul maktablarini O‘zbekistonda joriy qilgan yetakchi jadidlardan.",
+      "image": "assets/images/munavvar.jpg",
+      "works": ["Muallimlar uchun qo‘llanma"],
+      "photos": ["assets/images/mun1.jpg"],
+      "timeline": [
+        { "year": 1906, "text": "Yangi usuldagi maktab ochdi." }
+      ]
+    },
+    {
+      "id": "abduraimov",
+      "name": "Abdurauf Fitrat",
+      "born": 1886,
+      "died": 1938,
+      "short": "Jadidchilik mafkurachisi, siyosiy arbob.",
+      "bio": "Abdurauf Fitrat ma’rifat, siyosat va adabiyot sohalarida katta meros qoldirgan.",
+      "image": "assets/images/fit2.jpg",
+      "works": ["Rahbari Najot"],
+      "photos": ["assets/images/fit3.jpg"],
+      "timeline": [
+        { "year": 1921, "text": "Ma’rifiy islohotlarga boshchilik qildi." }
+      ]
+    }
+  ]
+}
